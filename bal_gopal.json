@@ -8,7 +8,7 @@
     "price": "₹599.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/0bQkeoJD",
-    "link": "template_buy.html?category=Bal_Gopal&prod=GreenYellow",
+    "link": "template_buy.html?category=bal_gopal&prod=GreenYellow",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -38,7 +38,7 @@
     "price": "₹699.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/06udoQQF",
-    "link": "template_buy.html?category=Bal_Gopal&prod=OrangeYellow",
+    "link": "template_buy.html?category=bal_gopal&prod=OrangeYellow",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -62,7 +62,7 @@
     "price": "₹599.00",
     "description": "",
     "amazonLink": "",
-    "link": "template_buy.html?category=Bal_Gopal&prod=RedMultiYellow_Setof3",
+    "link": "template_buy.html?category=bal_gopal&prod=RedMultiYellow_Setof3",
     "outOfStock": false,
     "comingSoon": true,
     "images": [
@@ -95,7 +95,7 @@
     "price": "₹599.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/09VVVv0e",
-    "link": "template_buy.html?category=Bal_Gopal&prod=White%26Yellow_Setof2",
+    "link": "template_buy.html?category=bal_gopal&prod=White%26Yellow_Setof2",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -131,7 +131,7 @@
     "price": "₹849.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/051sugFj",
-    "link": "template_buy.html?category=Bal_Gopal&prod=WhiteYellow",
+    "link": "template_buy.html?category=bal_gopal&prod=WhiteYellow",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -155,7 +155,7 @@
     "price": "₹699.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/0gt9Us7x",
-    "link": "template_buy.html?category=Bal_Gopal&prod=YellowOrange_GreenStripes",
+    "link": "template_buy.html?category=bal_gopal&prod=YellowOrange_GreenStripes",
     "outOfStock": false,
     "comingSoon": false,
     "images": [

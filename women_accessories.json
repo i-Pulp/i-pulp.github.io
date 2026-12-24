@@ -56,7 +56,7 @@
     "price": "₹",
     "description": "",
     "amazonLink": "https://amzn.in/d/02OBdtTZ",
-    "link": "template_buy.html?category=women_accessories&prod=Black_Muffler&Hat",
+    "link": "template_buy.html?category=women_accessories&prod=Black_Muffler%26Hat",
     "outOfStock": false,
     "comingSoon": true,
     "images": [
@@ -172,10 +172,10 @@
     "comingSoon": false,
     "images": [
       {
-        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Cream_Pink/01.jpg"
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Cream_Pink/02.jpg"
       },
       {
-        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Cream_Pink/02.jpg"
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Cream_Pink/01.jpg"
       },
       {
         "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Cream_Pink/03.jpg"
@@ -274,7 +274,7 @@
     "amazonLink": "",
     "link": "template_buy.html?category=women_accessories&prod=RedBlackWhite_Shawl",
     "outOfStock": false,
-    "comingSoon": false,
+    "comingSoon": true,
     "images": [
       {
         "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/RedBlackWhite_Shawl/01.png"
@@ -319,7 +319,7 @@
     "amazonLink": "",
     "link": "template_buy.html?category=women_accessories&prod=White_Shawl",
     "outOfStock": false,
-    "comingSoon": false,
+    "comingSoon": true,
     "images": [
       {
         "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/White_Shawl/1.png"
