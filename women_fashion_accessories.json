@@ -68,7 +68,7 @@
       "amazonLink": "https://www.amazon.in/",
       "link": "template_buy.html?category=women_fashion_accessories&prod=Gajra",
       "outOfStock": false,
-      "comingSoon": true,
+      "comingSoon": false,"sold":true,
       "images": [
         {
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/310551b80a3c4e9b5d3094234a248246eb93f5c7/Images/Category/Women_Fashion_Accessories/Gajra/1.jpg",

@@ -385,7 +385,7 @@
       "amazonLink": "https://amzn.in/d/0dObKAuA",
       "link": "template_buy.html?category=women_accessories&prod=Cream_Blackstrip_Shawl",
       "outOfStock": false,
-      "comingSoon": false,
+      "comingSoon": false,"sold":true,
       "images": [
         {
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/101b017ce5ed3f14b7bd605094457d7399ed0e23/Images/Category/Women_Accessories/Cream_Blackstrip_Shawl/12.jpg",
@@ -405,7 +405,7 @@
       "description": "A beautifully handcrafted crochet ponchu. Lightweight, elegant, and perfect for both everyday wear and festive styling.",
       "amazonLink": "https://www.amazon.in/gp/product/B0GS9Z27XT/ref=cx_skuctr_share_ls_srb?smid=AO46KA4WB8YPO&tag=ShopReferral_51da4375-6e58-40f8-aa16-0aa4fed494eb",
       "link": "template_buy.html?category=women_accessories&prod=Colourful_Poncho",
-      "outOfStock": false,
+      "outOfStock": false,"sold":true,
       "images": [
         {
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/0eb989732e27de84f4d0ade9d9a99c62813fbc4a/Images/Category/Women_Accessories/Colourful_Poncho/1.jpg",

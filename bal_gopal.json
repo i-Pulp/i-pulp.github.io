@@ -224,7 +224,7 @@
       "description": "Sizes 3 & 4 - A crisp and delightful hand-knitted dress for your deity. This poshak features clean, bold stripes of mint green and white, complemented by a soft, fluffy edge and decorative white ties tipped with pearl accents. Perfect for a refreshing, year-round look.",
       "amazonLink": "https://www.amazon.in/gp/product/B0G4HKNVR1/ref=cx_skuctr_share_ls_srb?smid=AO46KA4WB8YPO&tag=ShopReferral_e139d40c-f269-41f6-b983-1e31ece0d588",
       "link": "template_buy.html?category=bal_gopal&prod=green_white",
-      "outOfStock": false,
+      "outOfStock": false,"sold":true,
       "images": [
         {
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/232bca3c76c0a71060f6209139a22a5160103264/Images/Category/Bal_Gopal/Green_White/1.jpg",
@@ -373,7 +373,7 @@
       "description": "Sizes 3 & 4 - A striking and beautifully textured hand-knitted dress for your deity. This poshak features concentric rings of vibrant color with a fluffy white scalloped edge. Embellished with small beads, it offers a cheerful and warm look.",
       "amazonLink": "https://www.amazon.in/gp/product/B0G4HFF7KH/ref=cx_skuctr_share_ls_srb?smid=AO46KA4WB8YPO&tag=ShopReferral_19cec310-b4fc-4185-b995-31f796841e26",
       "link": "template_buy.html?category=bal_gopal&prod=pink_white",
-      "outOfStock": false,
+      "outOfStock": false,"sold":true,
       "images": [
         {
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/232bca3c76c0a71060f6209139a22a5160103264/Images/Category/Bal_Gopal/Pink_White/1.jpg",

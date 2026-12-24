@@ -8,7 +8,7 @@
     "price": "₹899.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/0b0Epzhm",
-    "link": "template_buy.html?category=Handbags&prod=Black_Setof2",
+    "link": "template_buy.html?category=handbags&prod=Black_Setof2",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -35,7 +35,7 @@
     "price": "₹599.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/0g9TMOvI",
-    "link": "template_buy.html?category=Handbags&prod=BlueYellow_Setof2",
+    "link": "template_buy.html?category=handbags&prod=BlueYellow_Setof2",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -56,7 +56,7 @@
     "price": "₹799.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/00AQab0l",
-    "link": "template_buy.html?category=Handbags&prod=GreenStripes",
+    "link": "template_buy.html?category=handbags&prod=GreenStripes",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -77,7 +77,7 @@
     "price": "₹1,499.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/03xCe7D0",
-    "link": "template_buy.html?category=Handbags&prod=HeartShaped_Flowers",
+    "link": "template_buy.html?category=handbags&prod=HeartShaped_Flowers",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -98,7 +98,7 @@
     "price": "₹799.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/0g9F0TOM",
-    "link": "template_buy.html?category=Handbags&prod=Multicolour_Patches",
+    "link": "template_buy.html?category=handbags&prod=Multicolour_Patches",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -122,7 +122,7 @@
     "price": "₹1,499.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/05tE2od7",
-    "link": "template_buy.html?category=Handbags&prod=Multicolour_Patches(Big)",
+    "link": "template_buy.html?category=handbags&prod=Multicolour_Patches(Big)",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -143,7 +143,7 @@
     "price": "₹799.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/05Ll0K5m",
-    "link": "template_buy.html?category=Handbags&prod=PinkYellowPurple",
+    "link": "template_buy.html?category=handbags&prod=PinkYellowPurple",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -164,7 +164,7 @@
     "price": "₹899.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/06cC1GoJ",
-    "link": "template_buy.html?category=Handbags&prod=PurpleCream_Flowers",
+    "link": "template_buy.html?category=handbags&prod=PurpleCream_Flowers",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -185,7 +185,7 @@
     "price": "₹1,499.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/05SGcNT2",
-    "link": "template_buy.html?category=Handbags&prod=Purple_Cartoon%26Flowers",
+    "link": "template_buy.html?category=handbags&prod=Purple_Cartoon%26Flowers",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -206,7 +206,7 @@
     "price": "₹699.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/05c9Zb9c",
-    "link": "template_buy.html?category=Handbags&prod=Purple_Flower_Setof2",
+    "link": "template_buy.html?category=handbags&prod=Purple_Flower_Setof2",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -236,9 +236,9 @@
     "price": "₹",
     "description": "",
     "amazonLink": "",
-    "link": "template_buy.html?category=Handbags&prod=WhiteBrown",
+    "link": "template_buy.html?category=handbags&prod=WhiteBrown",
     "outOfStock": false,
-    "comingSoon": false,
+    "comingSoon": false,"sold":true,
     "images": [
       {
         "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/WhiteBrown/01.jpg"
@@ -257,7 +257,7 @@
     "price": "₹999.00",
     "description": "",
     "amazonLink": "https://amzn.in/d/0dzXlRBM",
-    "link": "template_buy.html?category=Handbags&prod=YellowPurple",
+    "link": "template_buy.html?category=handbags&prod=YellowPurple",
     "outOfStock": false,
     "comingSoon": false,
     "images": [
@@ -338,7 +338,7 @@
       "amazonLink": "https://amzn.in/d/0fSe6auL",
       "link": "template_buy.html?category=handbags&prod=Black_Greenstrip_Tote_Bag",
       "outOfStock": false,
-      "comingSoon": false,
+      "comingSoon": false,"sold":true,
       "images": [
         {
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/101b017ce5ed3f14b7bd605094457d7399ed0e23/Images/Category/Handbags/Black_Greenstrip_Bag/1.jpg",
@@ -363,7 +363,7 @@
       "amazonLink": "https://amzn.in/d/09wPVUZT",
       "link": "template_buy.html?category=handbags&prod=Flower_Bucket_Bag",
       "outOfStock": false,
-      "comingSoon": false,
+      "comingSoon": false,"sold":true,
       "images": [
         {
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/main/Images/Category/Handbags/pinkWhite_Bag/1.jpg",
@@ -385,7 +385,7 @@
       "amazonLink": "https://amzn.in/d/0e9R0uf9",
       "link": "template_buy.html?category=handbags&prod=Drawstring_Bucket_Bag",
       "outOfStock": false,
-      "comingSoon": false,
+      "comingSoon": false,"sold":true,
       "images": [
         {
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/main/Images/Category/Handbags/greyWhite_Bag/2.jpg",
@@ -428,7 +428,7 @@
       "description": "A beautifully woven Pink Tote Bag, perfect for daily use or market trips. Features a sturdy handle and ample space. Eco-friendly and stylish.",
       "amazonLink": "https://www.amazon.in/gp/product/B0GS93SL26/ref=cx_skuctr_share_ls_srb?smid=AO46KA4WB8YPO&tag=ShopReferral_38862621-6c8a-4b1f-8bde-b43f6d0d569b",
       "link": "template_buy.html?category=handbags&prod=pink_tote_bag",
-      "outOfStock": false,
+      "outOfStock": false,"sold":true,
       "images": [
         {
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/main/Images/Category/Handbags/Pink_Tote_Bag/11.jpg",

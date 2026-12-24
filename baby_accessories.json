@@ -79,7 +79,7 @@
     "amazonLink": "https://amzn.in/d/0h9XrgKj",
     "link": "template_buy.html?category=baby_accessories&prod=CreamBlue_Poncho",
     "outOfStock": false,
-    "comingSoon": true,
+    "comingSoon": true, "sold":true,
     "images": [
       {
         "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Baby_Products/Poncho/CreamBlue_Poncho/1.png"
@@ -142,7 +142,7 @@
     "amazonLink": "https://amzn.in/d/0hYwwLSB",
     "link": "template_buy.html?category=baby_accessories&prod=PinkWhite_Poncho",
     "outOfStock": false,
-    "comingSoon": false,
+    "comingSoon": false,"sold": true,
     "images": [
       {
         "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Baby_Products/Poncho/PinkWhite_Poncho/1.png"
@@ -404,7 +404,7 @@
         }
       ],
       "outOfStock": false,
-      "comingSoon": true
+      "comingSoon": false,"sold": true
     },{
       "id": "Bedsheets",
       "title": "Bedsheets",
@@ -590,7 +590,7 @@
           "styles": "transform: scale(1.3);"
         }
       ],
-      "outOfStock": false, "comingSoon": false,"sold": false
+      "outOfStock": false, "comingSoon": false,"sold": true
     },
     {
       "id": "Triangle_Poncho",
@@ -638,7 +638,7 @@
           "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/main/Images/Category/Baby_Products/Poncho/Pink_White_Poncho/4.png"
         }
       ],
-      "outOfStock": false, "comingSoon": false,"sold": false
+      "outOfStock": false, "comingSoon": false,"sold": true
     },
     {
       "id": "Red_White_Frock",
@@ -783,7 +783,7 @@
           "classes": ["contain-h"]
         }
       ],
-      "outOfStock": false
+      "outOfStock": false,"sold": true
     },
     {
       "id": "white_blue_full_sweater",
@@ -944,7 +944,7 @@
           "styles": "transform: scale(1.4);"
         }
       ],
-      "outOfStock": false, "comingSoon": false,"sold": false
+      "outOfStock": false, "comingSoon": false,"sold": true
     },
     {
       "id": "red_frock",
