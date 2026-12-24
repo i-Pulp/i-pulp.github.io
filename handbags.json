@@ -2,7 +2,280 @@
   "title": "Crochet Handbags",
   "description": "Handcrafted crochet handbag. Blends traditional art with modern style. Made with soft, durable yarn for a unique texture. Perfect for a Boho-chic look or casual use. Lightweight and robust for essentials.",
   "products": [
-    {
+  {
+    "id": "Black_Setof2",
+    "title": "Bucket Bag & Phone Pouch Set ",
+    "price": "₹899.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0b0Epzhm",
+    "link": "template_buy.html?category=Handbags&prod=Black_Setof2",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Black_Setof2/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Black_Setof2/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Black_Setof2/03.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Black_Setof2/04.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Black_Setof2/05.jpg"
+      }
+    ]
+  },
+  {
+    "id": "BlueYellow_Setof2",
+    "title": "Phone Sling Bag & Coin Pouch Set",
+    "price": "₹599.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0g9TMOvI",
+    "link": "template_buy.html?category=Handbags&prod=BlueYellow_Setof2",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/BlueYellow_Setof2/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/BlueYellow_Setof2/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/BlueYellow_Setof2/03.jpg"
+      }
+    ]
+  },
+  {
+    "id": "GreenStripes",
+    "title": "GreenStripes Sling Bag",
+    "price": "₹799.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/00AQab0l",
+    "link": "template_buy.html?category=Handbags&prod=GreenStripes",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/GreenStripes/Gemini_Generated_Image_jsm96ljsm96ljsm9.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/GreenStripes/Gemini_Generated_Image_nxzhz4nxzhz4nxzh.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/GreenStripes/Gemini_Generated_Image_o43bs8o43bs8o43b.png"
+      }
+    ]
+  },
+  {
+    "id": "HeartShaped_Flowers",
+    "title": "Rose Shoulder Handbag",
+    "price": "₹1,499.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/03xCe7D0",
+    "link": "template_buy.html?category=Handbags&prod=HeartShaped_Flowers",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/HeartShaped_Flowers/Gemini_Generated_Image_8d11t78d11t78d11.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/HeartShaped_Flowers/Gemini_Generated_Image_l9ua64l9ua64l9ua.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/HeartShaped_Flowers/Gemini_Generated_Image_z8ssraz8ssraz8ss.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Multicolour_Patches",
+    "title": "Square Patch Tote Handbag",
+    "price": "₹799.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0g9F0TOM",
+    "link": "template_buy.html?category=Handbags&prod=Multicolour_Patches",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Multicolour_Patches/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Multicolour_Patches/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Multicolour_Patches/03.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Multicolour_Patches/04.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Multicolour_Patches(Big)",
+    "title": "Floral Hobo Tote Bag",
+    "price": "₹1,499.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/05tE2od7",
+    "link": "template_buy.html?category=Handbags&prod=Multicolour_Patches(Big)",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Multicolour_Patches%28Big%29/Gemini_Generated_Image_5bfg745bfg745bfg.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Multicolour_Patches%28Big%29/Gemini_Generated_Image_qiuw8yqiuw8yqiuw.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Multicolour_Patches%28Big%29/Gemini_Generated_Image_r3d61yr3d61yr3d6.jpg"
+      }
+    ]
+  },
+  {
+    "id": "PinkYellowPurple",
+    "title": "Pastel Floral Tote Purse",
+    "price": "₹799.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/05Ll0K5m",
+    "link": "template_buy.html?category=Handbags&prod=PinkYellowPurple",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/PinkYellowPurple/Gemini_Generated_Image_1j8nfe1j8nfe1j8n.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/PinkYellowPurple/Gemini_Generated_Image_3gqcho3gqcho3gqc.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/PinkYellowPurple/Gemini_Generated_Image_ucenrwucenrwucen.jpg"
+      }
+    ]
+  },
+  {
+    "id": "PurpleCream_Flowers",
+    "title": " Floral Potli Sling Purse",
+    "price": "₹899.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/06cC1GoJ",
+    "link": "template_buy.html?category=Handbags&prod=PurpleCream_Flowers",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/PurpleCream_Flowers/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/PurpleCream_Flowers/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/PurpleCream_Flowers/03.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Purple_Cartoon&Flowers",
+    "title": "Doll Floral Crossbody Purse",
+    "price": "₹1,499.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/05SGcNT2",
+    "link": "template_buy.html?category=Handbags&prod=Purple_Cartoon%26Flowers",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Purple_Cartoon%26Flowers/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Purple_Cartoon%26Flowers/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Purple_Cartoon%26Flowers/03.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Purple_Flower_Setof2",
+    "title": "Sling Bag & Phone Pouch Set",
+    "price": "₹699.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/05c9Zb9c",
+    "link": "template_buy.html?category=Handbags&prod=Purple_Flower_Setof2",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Purple_Flower_Setof2/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Purple_Flower_Setof2/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Purple_Flower_Setof2/03.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Purple_Flower_Setof2/04.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Purple_Flower_Setof2/05.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/Purple_Flower_Setof2/06.jpg"
+      }
+    ]
+  },
+  {
+    "id": "WhiteBrown",
+    "title": "",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "",
+    "link": "template_buy.html?category=Handbags&prod=WhiteBrown",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/WhiteBrown/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/WhiteBrown/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/WhiteBrown/03.jpg"
+      }
+    ]
+  },
+  {
+    "id": "YellowPurple",
+    "title": "Daisy Granny Bag",
+    "price": "₹999.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0dzXlRBM",
+    "link": "template_buy.html?category=Handbags&prod=YellowPurple",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/YellowPurple/Gemini_Generated_Image_9s1bwk9s1bwk9s1b.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/YellowPurple/Gemini_Generated_Image_g1tnqxg1tnqxg1tn.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/YellowPurple/Gemini_Generated_Image_jnahlhjnahlhjnah.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Handbags/YellowPurple/Gemini_Generated_Image_qln6kqqln6kqqln6.jpg"
+      }
+    ]
+  },
+  {
       "id": "Yellow_Tote_Bag",
       "title": "Yellow Tote Bag",
       "price": "₹499.00",

@@ -2,7 +2,382 @@
   "title": "Crochet Women's Wear",
   "description": "Handcrafted style meets effortless elegance. Our Crochet Women's Wear collection offers unique textures and beautiful, intricate designs, transforming classic techniques into modern, wearable art. Discover your next statement piece, from breezy to cozy, chic layers.",
   "products": [
+  {
+    "id": "Black",
+    "title": "Woolen Long Stole",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0auxs6nU",
+    "link": "template_buy.html?category=women_accessories&prod=Black",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
       {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/Black/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/Black/2.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/Black/3.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/Black/4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "BlackPink_Poncho",
+    "title": "Black Purple Woolen Poncho",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0dtKD4IV",
+    "link": "template_buy.html?category=women_accessories&prod=BlackPink_Poncho",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/BlackPink_Poncho/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/BlackPink_Poncho/2.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/BlackPink_Poncho/3.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/BlackPink_Poncho/4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Black_Muffler&Hat",
+    "title": "Floral Muffler Beanie (Black)",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/02OBdtTZ",
+    "link": "template_buy.html?category=women_accessories&prod=Black_Muffler&Hat",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Black_Muffler%26Hat/1.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Black_Muffler%26Hat/2.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Black_Muffler%26Hat/3.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Blue_Poncho",
+    "title": "Winter Cape (Sea Green)",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0aWPsD65",
+    "link": "template_buy.html?category=women_accessories&prod=Blue_Poncho",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Blue_Poncho/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Blue_Poncho/2.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Blue_Poncho/3.jpeg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Blue_Poncho/4.png"
+      }
+    ]
+  },
+  {
+    "id": "Blue_Sweater",
+    "title": "Blue Woolen Cardigan",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/088E1nqX",
+    "link": "template_buy.html?category=women_accessories&prod=Blue_Sweater",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Blue_Sweater/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Blue_Sweater/2.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Blue_Sweater/3.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Blue_Sweater/4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Brown_Shawl",
+    "title": "Woolen Shawl Lace Stole",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0iuCzYUh",
+    "link": "template_buy.html?category=women_accessories&prod=Brown_Shawl",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/Brown_Shawl/1.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/Brown_Shawl/2.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/Brown_Shawl/3.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Cream_Net_Poncho",
+    "title": "Floral Winter Cape (Off White)",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0iDrODO6",
+    "link": "template_buy.html?category=women_accessories&prod=Cream_Net_Poncho",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Cream_Net_Poncho/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Cream_Net_Poncho/2.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Cream_Net_Poncho/3.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Cream_Pink",
+    "title": "Boho Halter Neck Summer Beach Bralette",
+    "price": "₹1,499.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0j6V97wN",
+    "link": "template_buy.html?category=women_accessories&prod=Cream_Pink",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Cream_Pink/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Cream_Pink/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Cream_Pink/03.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Grey_Orange",
+    "title": "Orange & Grey Boho Halter Neck Summer Beach Bralette",
+    "price": "₹1,499.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0exraqQj",
+    "link": "template_buy.html?category=women_accessories&prod=Grey_Orange",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Grey_Orange/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Grey_Orange/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Grey_Orange/03.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Pink_Shawl",
+    "title": "Woolen Triangular Shawl",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0iDrODO6",
+    "link": "template_buy.html?category=women_accessories&prod=Pink_Shawl",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/Pink_Shawl/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/Pink_Shawl/2.jpeg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/Pink_Shawl/3.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/Pink_Shawl/4.jpeg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/Pink_Shawl/5.jpg"
+      }
+    ]
+  },
+  {
+    "id": "Purple_Poncho",
+    "title": "Woolen Poncho Top",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0iFll3kM",
+    "link": "template_buy.html?category=women_accessories&prod=Purple_Poncho",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Purple_Poncho/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Purple_Poncho/2.png"
+      }
+    ]
+  },
+  {
+    "id": "Purple_Poncho2",
+    "title": "Woolen Poncho Top",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0b7aFJSn",
+    "link": "template_buy.html?category=women_accessories&prod=Purple_Poncho2",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Purple_Poncho2/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Poncho/Purple_Poncho2/2.jpg"
+      }
+    ]
+  },
+  {
+    "id": "RedBlackWhite_Shawl",
+    "title": "",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "",
+    "link": "template_buy.html?category=women_accessories&prod=RedBlackWhite_Shawl",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/RedBlackWhite_Shawl/01.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/RedBlackWhite_Shawl/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/RedBlackWhite_Shawl/03.png"
+      }
+    ]
+  },
+  {
+    "id": "White",
+    "title": "White Woolen Shawl",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/02IY2wDg",
+    "link": "template_buy.html?category=women_accessories&prod=White",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/White/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/White/2.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/White/3.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/White/4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "White_Shawl",
+    "title": "",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "",
+    "link": "template_buy.html?category=women_accessories&prod=White_Shawl",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/White_Shawl/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/White_Shawl/2.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/White_Shawl/3.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Shawl/White_Shawl/4.png"
+      }
+    ]
+  },
+  {
+    "id": "Yellow",
+    "title": "Muffler Stole (Yellow)",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0718Z8bZ",
+    "link": "template_buy.html?category=women_accessories&prod=Yellow",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/Yellow/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/Yellow/2.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Stole/Yellow/3.png"
+      }
+    ]
+  },
+  {
+    "id": "Yellow_Pink_Purple",
+    "title": "Pink & Yellow Striped High Neck Halter Summer Tank Top",
+    "price": "₹1,499.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0cKynX6V",
+    "link": "template_buy.html?category=women_accessories&prod=Yellow_Pink_Purple",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Yellow_Pink_Purple/02.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Yellow_Pink_Purple/01.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/CropTop/Yellow_Pink_Purple/03.jpg"
+      }
+    ]
+  }
+,{
       "id": "Cream_Blackstrip_Shawl",
       "title": "Cream Shawl",
       "price": "₹2,499.00",

@@ -2,7 +2,187 @@
   "title": "Bal Gopal Crochet Poshak",
   "description": "This Bal Gopal Crochet Poshak is lovingly handmade to honor Thakur Ji. Every stitch reflects devotion, purity, and care—ideal for Mangla, Shringar, Rajbhog, or festival celebrations like Janmashtami.",
   "products": [
-    {
+  {
+    "id": "GreenYellow",
+    "title": "Kanha Ji Shringar Vastra (3-4)",
+    "price": "₹599.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0bQkeoJD",
+    "link": "template_buy.html?category=Bal_Gopal&prod=GreenYellow",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/GreenYellow/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/GreenYellow/2.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/GreenYellow/3.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/GreenYellow/4.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/GreenYellow/5.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/GreenYellow/6.jpg"
+      }
+    ]
+  },
+  {
+    "id": "OrangeYellow",
+    "title": "Woolen Poshak with Cap (5-6)",
+    "price": "₹699.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/06udoQQF",
+    "link": "template_buy.html?category=Bal_Gopal&prod=OrangeYellow",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/OrangeYellow/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/OrangeYellow/2.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/OrangeYellow/3.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/OrangeYellow/4.png"
+      }
+    ]
+  },
+  {
+    "id": "RedMultiYellow_Setof3",
+    "title": "",
+    "price": "₹599.00",
+    "description": "",
+    "amazonLink": "",
+    "link": "template_buy.html?category=Bal_Gopal&prod=RedMultiYellow_Setof3",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/RedMultiYellow_Setof3/01.jpeg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/RedMultiYellow_Setof3/02.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/RedMultiYellow_Setof3/03.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/RedMultiYellow_Setof3/04.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/RedMultiYellow_Setof3/5.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/RedMultiYellow_Setof3/6.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/RedMultiYellow_Setof3/7.png"
+      }
+    ]
+  },
+  {
+    "id": "White&Yellow_Setof2",
+    "title": "Crochet Poshak & Night Suit (0-1)",
+    "price": "₹599.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/09VVVv0e",
+    "link": "template_buy.html?category=Bal_Gopal&prod=White%26Yellow_Setof2",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/White%26Yellow_Setof2/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/White%26Yellow_Setof2/2.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/White%26Yellow_Setof2/3.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/White%26Yellow_Setof2/4.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/White%26Yellow_Setof2/5.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/White%26Yellow_Setof2/6.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/White%26Yellow_Setof2/7.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/White%26Yellow_Setof2/8.png"
+      }
+    ]
+  },
+  {
+    "id": "WhiteYellow",
+    "title": "Poshak & Night Suit (5-6)",
+    "price": "₹849.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/051sugFj",
+    "link": "template_buy.html?category=Bal_Gopal&prod=WhiteYellow",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/WhiteYellow/1.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/WhiteYellow/2.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/WhiteYellow/3.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/WhiteYellow/4.jpg"
+      }
+    ]
+  },
+  {
+    "id": "YellowOrange_GreenStripes",
+    "title": "Kanha Ji Shringar Vastra (6-7)",
+    "price": "₹699.00",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0gt9Us7x",
+    "link": "template_buy.html?category=Bal_Gopal&prod=YellowOrange_GreenStripes",
+    "outOfStock": false,
+    "comingSoon": false,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/YellowOrange_GreenStripes/01.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/YellowOrange_GreenStripes/02.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/YellowOrange_GreenStripes/03.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/YellowOrange_GreenStripes/04.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/YellowOrange_GreenStripes/05.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/YellowOrange_GreenStripes/3.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Bal_Gopal/YellowOrange_GreenStripes/4.png"
+      }
+    ]
+  }
+,{
       "id": "green",
       "title": "Bal Gopal Green Crochet Poshak",
       "price": "₹599.0",

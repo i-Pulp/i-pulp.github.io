@@ -3,6 +3,23 @@
   "description": "Curated decor for the modern home. From statement accents to everyday essentials, we help you create a space that's as sophisticated as it is comfortable.",
   "products": [
     {
+      "id": "Crochet_Bouquet",
+      "title": "Crochet Bouquet",
+      "price": "",
+      "description": "",
+      "amazonLink": "",
+      "link": "template_buy.html?category=home_accessories&prod=Crochet_Bouquet",
+      "outOfStock": true,
+      "comingSoon": false,
+      "images": [
+        {
+          "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Home_Accessories/Crochet%20Bouquet/01.jpg"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Home_Accessories/Crochet%20Bouquet/02.jpg"
+        }
+      ]
+    },{
       "id": "blue_grey",
       "title": "Curtain Tie",
       "price": "₹299.00",
