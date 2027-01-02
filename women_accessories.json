@@ -3,6 +3,26 @@
   "description": "Handcrafted style meets effortless elegance. Our Crochet Women's Wear collection offers unique textures and beautiful, intricate designs, transforming classic techniques into modern, wearable art. Discover your next statement piece, from breezy to cozy, chic layers.",
   "products": [
   {
+    "id": "Black_Muffler",
+    "title": "Woolen Black Muffler",
+    "price": "₹",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0auxs6nU",
+    "link": "template_buy.html?category=women_accessories&prod=Black_Muffler",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Black_Muffler/1.jpg"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Black_Muffler/2.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Women_Accessories/Black_Muffler/3.png"
+      }
+    ]
+  },{
     "id": "Black",
     "title": "Woolen Long Stole",
     "price": "₹",

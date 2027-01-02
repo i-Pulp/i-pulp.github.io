@@ -3,6 +3,29 @@
   "description": "Charming crochet wearables and decor paired with practical everyday accessories for kids. Explore our delightful collection of handmade baby hats, booties, blankets, stuffed toys, and more, crafted with care for your little ones.",
   "products": [
   {
+    "id": "Black_crochetFrock",
+    "title": "Woolen Black Frock for Winter",
+    "price": "₹999",
+    "description": "",
+    "amazonLink": "https://amzn.in/d/0arBp6BI",
+    "link": "template_buy.html?category=baby_accessories&prod=Black_crochetFrock",
+    "outOfStock": false,
+    "comingSoon": true,
+    "images": [
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Baby_Products/Poncho/Black_crochetFrock/01.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Baby_Products/Poncho/Black_crochetFrock/02.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Baby_Products/Poncho/Black_crochetFrock/03.png"
+      },
+      {
+        "src": "https://raw.githubusercontent.com/i-Pulp/i-pulp.github.io/93e56dea2bb6cc124d0a6d2684477214a6381f9e/Images/Category/Baby_Products/Poncho/Black_crochetFrock/04.png"
+      }
+    ]
+  },{
     "id": "BlueWhite2_Poncho",
     "title": "Woolen Poncho Winter Cape",
     "price": "₹999",
